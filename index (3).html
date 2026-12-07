@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a2f67">
+<meta name="description" content="Official Magical 9 prize claim page for Magical Touch QuickLube.">
+<title>Magical 9 | Official Prize Claim Page</title>
+<style>
+:root{
+  --navy:#0a2f67;
+  --navy-2:#123f86;
+  --blue:#195ecc;
+  --blue-2:#2a73e8;
+  --red:#e53945;
+  --red-2:#ff5a64;
+  --ink:#13233e;
+  --muted:#586883;
+  --line:#d9e3f1;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --soft:#eef4fc;
+  --shadow:0 16px 46px rgba(12,36,78,.10);
+  --radius:22px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;background:linear-gradient(180deg,#eef4fb 0,#f8fbff 180px,var(--bg) 181px);color:var(--ink);line-height:1.55}
+a{color:var(--navy-2)}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid #ff7b85;outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.topstrip{background:#081f46;color:#dce7fb;font-size:13px;font-weight:700}
+.topstrip .wrap{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;padding:10px 22px}
+.topstrip span::before{content:"•";margin-right:8px;color:#ff8a92}
+.topstrip span:first-child::before{content:"";margin-right:0}
+.hero{padding:22px 0 40px;background:linear-gradient(135deg,#0a2f67 0%,#195ecc 62%,#2a73e8 100%);position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;right:-120px;top:-120px;width:360px;height:360px;background:radial-gradient(circle at center,rgba(255,255,255,.18),rgba(255,255,255,0) 66%);pointer-events:none}
+.hero:after{content:"";position:absolute;inset:auto 0 0 0;height:10px;background:linear-gradient(90deg,var(--red) 0 18%,transparent 18% 20%,var(--red) 20% 38%,transparent 38% 40%,var(--red) 40% 58%,transparent 58% 60%,var(--red) 60% 78%,transparent 78% 80%,var(--red) 80% 100%);opacity:.85}
+.brandbar{display:flex;justify-content:space-between;align-items:center;gap:22px;background:#ffffff;border:1px solid rgba(255,255,255,.75);border-radius:26px;padding:14px 18px;box-shadow:0 14px 34px rgba(7,20,51,.18);position:relative;z-index:1}
+.brandleft{display:flex;align-items:center;gap:20px;min-width:0}
+.logo-card{background:transparent;border:0;border-radius:0;padding:0;display:flex;align-items:center;justify-content:center;box-shadow:none;min-width:0}
+.logo-card img{display:block;height:auto;width:min(31vw,340px);max-width:100%;object-fit:contain;mix-blend-mode:multiply}
+.brandcopy{min-width:0}
+.badge{display:inline-block;background:#eff5ff;color:#0f408e;border:1px solid #cde0ff;padding:5px 10px;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.brandcopy p{margin:8px 0 0;color:#4c5e79;font-size:14px}
+.location{text-align:right;color:#2b4470;font-size:14px;font-weight:700;line-height:1.35}
+.location .small{display:block;color:#6a7d98;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.herobody{display:grid;grid-template-columns:1.15fr .85fr;gap:26px;align-items:center;padding:34px 0 18px;position:relative;z-index:1}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:12px;font-weight:900;letter-spacing:.18em;color:#dce8ff;text-transform:uppercase;margin-bottom:16px}
+.kicker:before{content:"";width:34px;height:4px;border-radius:999px;background:#ff8d97}
+h1{margin:0;font-size:clamp(44px,9vw,88px);line-height:.96;letter-spacing:-.05em;color:#fff;font-weight:950;font-style:italic;text-shadow:0 10px 22px rgba(0,0,0,.20)}
+.lead{margin:18px 0 0;color:#edf4ff;font-size:clamp(17px,2.5vw,22px);max-width:620px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.hero-social-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.hero-social-actions .btn{padding:11px 15px;font-size:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:900;border-radius:14px;padding:14px 18px;transition:.18s ease;box-shadow:0 10px 24px rgba(6,25,61,.18)}
+.btn.primary{background:#fff;color:#0c3a84}
+.btn.primary:hover{transform:translateY(-1px);background:#f2f6ff}
+.btn.secondary{background:rgba(255,255,255,.10);color:#fff;border:1px solid rgba(255,255,255,.25);box-shadow:none}
+.btn.secondary:hover{background:rgba(255,255,255,.16)}
+.quickcard{background:rgba(255,255,255,.98);border:1px solid rgba(255,255,255,.65);border-radius:26px;padding:22px;box-shadow:var(--shadow)}
+.quickcard h2{margin:0 0 10px;font-size:26px;line-height:1.1;color:#0d2f69}
+.quicklist{display:grid;gap:11px;margin-top:16px}
+.quickitem{display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-top:1px solid #e5edf8}
+.quickitem:first-child{border-top:0;padding-top:0}
+.num{width:31px;height:31px;border-radius:10px;background:linear-gradient(180deg,var(--red),#cc2d38);color:#fff;display:grid;place-items:center;font-weight:900;flex:none}
+.quickitem b{display:block;color:#103a81;margin-bottom:2px}
+.main{padding:36px 0 70px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:28px}
+.section-label{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#2d67c0;font-weight:900;margin:0 0 10px}
+.h2{margin:0 0 14px;font-size:clamp(28px,4vw,38px);line-height:1.12;letter-spacing:-.04em;color:#142a4f}
+.sub{margin:0;color:var(--muted)}
+.prizes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}
+.prize{background:linear-gradient(180deg,#ffffff,#f7fbff);border:1px solid #d9e6f6;border-radius:16px;padding:14px 15px;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:76px}
+.prize b{display:block;font-size:16px;color:#123775}
+.prize span{display:block;font-size:13px;color:#61728d;margin-top:3px}
+.prize .tag{font-size:12px;font-weight:900;padding:6px 9px;border-radius:999px;background:#edf4ff;color:#1c5abb;white-space:nowrap}
+.prize.grand{background:linear-gradient(135deg,#fff 0,#f6f9ff 40%,#ffecee 100%);border-color:#f0c6cc}
+.highlight{background:linear-gradient(135deg,#0d2f69,#1e64d0);color:#fff}
+.highlight .section-label{color:#d8e6ff}
+.highlight .h2{color:#fff}
+.highlight .sub{color:#e6eeff}
+.feature-list{display:grid;gap:11px;margin-top:20px}
+.feature{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:14px 15px}
+.feature b{display:block;font-size:16px;margin-bottom:4px}
+.feature span{color:#ebf2ff}
+.notice{margin-top:18px;background:#eef5ff;color:#38527c;border:1px solid #d7e3f7;border-radius:16px;padding:14px 16px;font-size:14px}
+.notice strong{color:#153c7f}
+.rulebox{margin-top:18px;background:#f6f9fd;border:1px solid #dce7f4;border-radius:18px;padding:18px}
+.rulebox h3{margin:0 0 10px;font-size:19px;color:#173d80}
+.rulebox ul{margin:10px 0 0 18px;padding:0}
+.rulebox li{margin:7px 0;color:#475b79}
+.faq details{background:#fff;border:1px solid #dce6f3;border-radius:16px;padding:16px 18px;margin-top:12px;box-shadow:0 10px 28px rgba(13,31,65,.05)}
+.faq summary{cursor:pointer;list-style:none;font-weight:900;color:#12356f}
+.faq summary::-webkit-details-marker{display:none}
+.faq p,.faq li{color:#4f617e}
+.footer{padding:10px 0 54px}
+.foot{background:#0b2149;color:#d9e7ff;border-radius:22px;padding:22px;display:flex;justify-content:space-between;gap:16px;align-items:flex-start}
+.foot b{color:#fff}
+.foot .cta{text-align:right}
+.foot .cta a{color:#fff}
+.smalltext{font-size:13px;color:#d9e7ff}
+@media (max-width: 900px){
+  .herobody,.grid{grid-template-columns:1fr}
+  .location{text-align:left}
+  .brandbar{flex-direction:column;align-items:flex-start}
+  .foot{flex-direction:column}
+  .foot .cta{text-align:left}
+}
+@media (max-width: 640px){
+  .prizes{grid-template-columns:1fr}
+  .hero{padding-top:14px}
+  .logo-card img{width:min(84vw,320px);height:auto}
+  .brandbar{border-radius:20px}
+  .card{padding:22px}
+  .wrap{padding:0 16px}
+}
+
+/* Magical Touch company credibility — sourced from the official company website */
+.credibility{margin:0 auto 22px;background:#fff;border:1px solid #d9e5f4;
+  border-radius:22px;box-shadow:0 16px 46px rgba(12,36,78,.08);
+  padding:26px 28px}
+.credibility-top{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:18px}
+.credibility-top h2{margin:3px 0 0;font-size:clamp(23px,4vw,32px);line-height:1.15;letter-spacing:-.035em;color:#12356f}
+.credibility-top a{color:#1756b0;font-weight:800;text-decoration:none;white-space:nowrap}
+.credibility-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.credibility-stat{background:linear-gradient(180deg,#f8fbff,#eef4fc);
+  border:1px solid #dae7f8;border-radius:15px;padding:17px 14px;text-align:center}
+.credibility-stat strong{display:block;font-size:clamp(30px,5vw,43px);line-height:1.12;letter-spacing:-.05em;color:#1554b6;font-weight:950}
+.credibility-stat span{display:block;font-size:13px;font-weight:750;color:#536785;margin-top:5px}
+.credibility-note{font-size:13px;color:#586883;margin:16px 0 0}
+.credibility-link{display:inline-block;color:#1554b6;font-weight:800;margin-top:8px}
+@media(max-width:680px){
+  .credibility{padding:20px}
+  .credibility-top{display:block}
+  .credibility-top a{display:inline-block;margin-top:10px}
+  .credibility-grid{gap:8px}
+  .credibility-stat{padding:14px 7px}
+  .credibility-stat strong{font-size:28px}
+  .credibility-stat span{font-size:11px}
+}
+
+
+/* Location finder: five confirmed Magical 9 participating locations */
+.finder{margin:0 0 22px;padding:clamp(22px,4vw,34px);background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.finder-intro{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;align-items:start}
+.finder h2{margin:0 0 9px;font-size:clamp(26px,4vw,34px);letter-spacing:-.035em;line-height:1.18;color:#142a4f}
+.finder p{color:#51627f;margin:0 0 12px}
+.finder label{display:block;font-weight:850;color:#163f88;margin-bottom:8px}
+.finder select{display:block;width:100%;font:inherit;font-weight:700;color:#14356c;border:1px solid #c5d6ef;border-radius:13px;padding:14px;background:#f7faff;outline-offset:4px}
+.store-result{background:linear-gradient(135deg,#edf5ff,#fbfdff);border:1px solid #d2e3fb;border-radius:15px;padding:16px 18px;margin-top:12px;min-height:155px}
+/* CSS-first selection keeps address switching functional even in previews that block scripts. */
+#store-details .store-result{display:none}
+#locations:has(#store-select option[value="0"]:checked) .store-result[data-store="0"],
+#locations:has(#store-select option[value="1"]:checked) .store-result[data-store="1"],
+#locations:has(#store-select option[value="2"]:checked) .store-result[data-store="2"],
+#locations:has(#store-select option[value="3"]:checked) .store-result[data-store="3"],
+#locations:has(#store-select option[value="4"]:checked) .store-result[data-store="4"]{display:block}
+.store-result[hidden]{display:none}
+.store-result h3{margin:7px 0 4px;font-size:22px;color:#133b82}
+.store-result p{font-size:14px;margin-bottom:9px}
+.store-result a{color:#1556b3;font-weight:850;text-decoration:none}
+.store-tag{font-size:11px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:#d13d4c}
+.finder-note{font-size:13px;margin:14px 0 0!important;background:#f6f9fd;padding:11px 13px;border-radius:10px;border:1px solid #e3eaf4}
+@media(max-width:750px){.finder-intro{grid-template-columns:1fr}.store-result{min-height:0}}
+
+
+/* Smooth service ticker inspired by the company's main website */
+.service-ticker {
+  background:#d82e3d;color:#ffffff;overflow:hidden;width:100%;
+  border-bottom:1px solid rgba(255,255,255,.12);
+}
+.ticker-track {display:flex;width:max-content;animation:service-scroll 38s linear infinite;will-change:transform}
+.ticker-group{display:flex;flex-shrink:0;align-items:center;white-space:nowrap}
+.ticker-item{display:inline-flex;align-items:center;gap:20px;padding:12px 18px;
+  font-size:12px;font-weight:850;letter-spacing:.085em;text-transform:uppercase}
+.ticker-item::before{content:"";display:inline-block;flex:none;width:6px;height:6px;
+  border-radius:999px;background:#ffffff;box-shadow:0 0 0 3px rgba(255,255,255,.18)}
+@keyframes service-scroll {to {transform:translateX(-50%)}}
+.service-ticker:hover .ticker-track{animation-play-state:paused}
+@media(prefers-reduced-motion:reduce){
+  .ticker-track{animation:none;width:100%;overflow-x:auto;scrollbar-width:thin}
+  .ticker-group[aria-hidden="true"]{display:none}
+}
+
+
+@media (min-width: 641px) and (max-width: 1000px) {
+  .brandleft{flex-wrap:wrap;gap:10px}
+  .logo-card img{width:min(42vw,320px)}
+}
+
+</style>
+</head>
+<body>
+<div class="service-ticker" aria-label="Magical Touch services and benefits"><div class="ticker-track"><div class="ticker-group"><span class="ticker-item">FAST. CLEAN. DONE RIGHT.</span><span class="ticker-item">OIL CHANGES</span><span class="ticker-item">FREE FLUID TOP-OFFS</span><span class="ticker-item">TIRE ROTATIONS</span><span class="ticker-item">WIPER BLADES</span><span class="ticker-item">CABIN FILTERS</span><span class="ticker-item">RADIATOR SERVICE</span><span class="ticker-item">TRANSMISSION SERVICE</span><span class="ticker-item">ENGINE CLEANING</span><span class="ticker-item">WALK-INS WELCOME</span></div><div class="ticker-group" aria-hidden="true"><span class="ticker-item">FAST. CLEAN. DONE RIGHT.</span><span class="ticker-item">OIL CHANGES</span><span class="ticker-item">FREE FLUID TOP-OFFS</span><span class="ticker-item">TIRE ROTATIONS</span><span class="ticker-item">WIPER BLADES</span><span class="ticker-item">CABIN FILTERS</span><span class="ticker-item">RADIATOR SERVICE</span><span class="ticker-item">TRANSMISSION SERVICE</span><span class="ticker-item">ENGINE CLEANING</span><span class="ticker-item">WALK-INS WELCOME</span></div></div></div>
+<header class="hero">
+  <div class="wrap">
+    <div class="brandbar">
+      <div class="brandleft">
+        <div class="logo-card"><img src="data:image/webp;base64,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" alt="Magical Touch QuickLube logo"></div>
+        <div class="brandcopy">
+          <div class="badge">Official prize claim page</div>
+          <p>Customer redemption instructions for the <strong>Magical 9</strong> scratch-off promotion.</p>
+        </div>
+      </div>
+      <div class="location"><span class="small">Find your Magical Touch</span>5 participating locations in Michigan &amp; Ohio<br><a href="#locations" style="color:#165ab5;font-weight:900">Choose a location ↓</a></div>
+    </div>
+
+    <div class="herobody">
+      <div>
+        <div class="kicker">Magical 9 · Scratch & Match</div>
+        <h1>YOU WON!</h1>
+        <p class="lead">Congratulations on your Magical 9 win. Find a participating Magical Touch QuickLube near you, bring your original winning card, and we’ll help you claim your prize.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#redeem">How to claim your prize</a>
+        </div>
+        <div class="hero-social-actions" aria-label="Connect with Magical Touch QuickLube">
+          <a class="btn secondary" href="https://magicaltouchquicklube.com/" target="_blank" rel="noopener noreferrer">Visit Our Website</a>
+          <a class="btn secondary" href="https://www.instagram.com/magicaltouchquicklubes/" target="_blank" rel="noopener noreferrer">Follow Us on Instagram</a>
+        </div>
+      </div>
+
+      <div class="quickcard">
+        <h2>Quick claim steps</h2>
+        <div class="quicklist">
+          <div class="quickitem"><div class="num">1</div><div><b>Bring your original winning card</b><span>Choose a participating Magical Touch location and present your card before service.</span></div></div>
+          <div class="quickitem"><div class="num">2</div><div><b>We confirm your prize</b><span>We’ll check your matching prize and the card’s unique control code.</span></div></div>
+          <div class="quickitem"><div class="num">3</div><div><b>Enjoy your reward</b><span>Discounts and service prizes are redeemed in shop. Grand-prize winners speak with the Service Manager.</span></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="main wrap">
+
+<section class="credibility" aria-label="About Magical Touch QuickLube">
+  <div class="credibility-top">
+    <div>
+      <p class="section-label">THE MAGICAL TOUCH DIFFERENCE</p>
+      <h2>Built on years of taking care of drivers.</h2>
+    </div>
+    <a href="https://magicaltouchquicklube.com/" target="_blank" rel="noopener noreferrer">Explore our main website ↗</a>
+  </div>
+  <div class="credibility-grid">
+    <div class="credibility-stat"><strong>5</strong><span>Magical 9 participating locations</span></div>
+    <div class="credibility-stat"><strong>20+</strong><span>Years of experience</span></div>
+    <div class="credibility-stat"><strong>50,000+</strong><span>Oil changes completed</span></div>
+  </div>
+  <p class="credibility-note">From routine oil changes to vehicle maintenance, Magical Touch QuickLube has built its name on convenient service and genuine care. Magical 9 prizes are accepted at the five participating locations listed below.</p>
+  <a class="credibility-link" href="https://magicaltouchquicklube.com/" target="_blank" rel="noopener noreferrer">Learn more about Magical Touch QuickLube ↗</a>
+</section>
+
+<section class="finder" id="locations" aria-labelledby="finder-title">
+  <div class="finder-intro">
+    <div>
+      <p class="section-label">FIND YOUR MAGICAL TOUCH</p>
+      <h2 id="finder-title">Redeem at any participating Magical Touch QuickLube location.</h2>
+      <p>Choose from the five locations participating in Magical 9 — four in Michigan and one in Ohio.</p>
+      <p>Bring your original winning card before service. All eight prize types, including the one-year grand prize, may be redeemed at the participating location you choose.</p>
+    </div>
+    <div>
+      <label for="store-select">Choose a participating location</label>
+      <select id="store-select" aria-label="Choose a participating Magical Touch location">
+        <option value="0">Allen Park</option>
+        <option value="1">Garden City – Ford Road</option>
+        <option value="2">Detroit – West 7 Mile</option>
+        <option value="3">Beavercreek, Ohio</option>
+        <option value="4">Basha&#x27;s Magical Touch – Clinton Township</option>
+      </select>
+      <div id="store-details" aria-live="polite">
+        <article class="store-result" data-store="0" >
+          <span class="store-tag">Michigan location</span>
+          <h3>Allen Park</h3>
+          <p>9055 Pelham Rd, Allen Park, MI 48101</p>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=9055%20Pelham%20Rd%2C%20Allen%20Park%2C%20MI%2048101" target="_blank" rel="noopener noreferrer">Get directions ↗</a>
+        </article>
+        <article class="store-result" data-store="1">
+          <span class="store-tag">Michigan location</span>
+          <h3>Garden City – Ford Road</h3>
+          <p>28016 Ford Rd, Garden City, MI 48135</p>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=28016%20Ford%20Rd%2C%20Garden%20City%2C%20MI%2048135" target="_blank" rel="noopener noreferrer">Get directions ↗</a>
+        </article>
+        <article class="store-result" data-store="2">
+          <span class="store-tag">Michigan location</span>
+          <h3>Detroit – West 7 Mile</h3>
+          <p>10700 W 7 Mile Rd, Detroit, MI 48221</p>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=10700%20W%207%20Mile%20Rd%2C%20Detroit%2C%20MI%2048221" target="_blank" rel="noopener noreferrer">Get directions ↗</a>
+        </article>
+        <article class="store-result" data-store="3">
+          <span class="store-tag">Ohio location</span>
+          <h3>Beavercreek, Ohio</h3>
+          <p>4497 Indian Ripple Rd, Beavercreek, OH 45440</p>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=4497%20Indian%20Ripple%20Rd%2C%20Beavercreek%2C%20OH%2045440" target="_blank" rel="noopener noreferrer">Get directions ↗</a>
+        </article>
+        <article class="store-result" data-store="4">
+          <span class="store-tag">Michigan location</span>
+          <h3>Basha&#x27;s Magical Touch – Clinton Township</h3>
+          <p>36700 Groesbeck Hwy, Clinton Township, MI 48035</p>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=36700%20Groesbeck%20Hwy%2C%20Clinton%20Township%2C%20MI%2048035" target="_blank" rel="noopener noreferrer">Get directions ↗</a>
+        </article>
+      </div>
+    </div>
+  </div>
+  <p class="finder-note"><strong>Won 1 Year of Free Oil Changes?</strong> Bring your original winning card to any participating location and ask for the Service Manager. Your one-vehicle registration and activation are completed in person.</p>
+</section>
+  <div class="grid" id="redeem">
+    <section class="card">
+      <p class="section-label">Prize guide</p>
+      <h2 class="h2">What your matching prize means</h2>
+      <p class="sub">Match 3 identical prizes anywhere on your scratch-off card. Bring your original card with you when you visit.</p>
+      <div class="prizes">
+        <div class="prize"><div><b>$10 OFF</b><span>$10 off one oil change</span></div><div class="tag">Prize</div></div>
+        <div class="prize"><div><b>$15 OFF</b><span>$15 off one oil change</span></div><div class="tag">Prize</div></div>
+        <div class="prize"><div><b>$20 OFF</b><span>$20 off one oil change</span></div><div class="tag">Prize</div></div>
+        <div class="prize"><div><b>$25 OFF</b><span>$25 off one oil change</span></div><div class="tag">Prize</div></div>
+        <div class="prize"><div><b>FREE TIRE ROTATION</b><span>One free tire rotation</span></div><div class="tag">Service</div></div>
+        <div class="prize"><div><b>FREE WIPER BLADE PAIR</b><span>One free pair of wiper blades</span></div><div class="tag">Service</div></div>
+        <div class="prize"><div><b>50% OFF</b><span>50% off a qualifying oil change. Conventional oil changes excluded.</span></div><div class="tag">Prize</div></div>
+        <div class="prize grand"><div><b>1 YEAR FREE OIL CHANGES</b><span>Our grand prize</span></div><div class="tag">Grand Prize</div></div>
+      </div>
+      <div class="notice"><strong>Important:</strong> One prize per card. Bring the original winning card so our team can verify your prize and control code.</div>
+    </section>
+
+    <section class="card highlight">
+      <p class="section-label">Grand prize winners</p>
+      <h2 class="h2">Won 1 Year of Free Oil Changes?</h2>
+      <p class="sub">Congratulations — you won our grand prize! Bring your original winning card to <strong>any participating Magical Touch QuickLube location</strong> and ask to speak with the <strong>Service Manager</strong> to activate it in person.</p>
+      <div class="feature-list">
+        <div class="feature"><b>One registered vehicle only</b><span>Your prize is tied to one specific vehicle and its VIN.</span></div>
+        <div class="feature"><b>12 months of qualifying oil changes</b><span>Your year begins on the date of your first free oil change.</span></div>
+        <div class="feature"><b>Service interval applies</b><span>Return every 6,000 miles or 6 months, whichever comes first.</span></div>
+        <div class="feature"><b>In-shop registration</b><span>We’ll complete a grand-prize agreement with your name, VIN, mileage, and activation date.</span></div>
+      </div>
+      <div class="rulebox">
+        <h3>What happens in person?</h3>
+        <ul>
+          <li>We verify your original winning card and control code.</li>
+          <li>We register your vehicle and record the VIN and starting mileage.</li>
+          <li>You sign the winner agreement and receive a copy for your records.</li>
+          <li>We track your future visits under that registered vehicle.</li>
+        </ul>
+      </div>
+    </section>
+  </div>
+
+  <section class="card" style="margin-top:20px">
+    <p class="section-label">Official information</p>
+    <h2 class="h2">Simple rules, clearly explained</h2>
+    <p class="sub">We want this promotion to be exciting and easy to understand. Here are the key details most customers need.</p>
+    <div class="grid" style="margin-top:18px">
+      <div>
+        <div class="rulebox" style="margin-top:0">
+          <h3>Regular prizes</h3>
+          <ul>
+            <li>Bring your original winning card before service.</li>
+            <li>Discounts apply to one oil change only. The 50% off prize excludes conventional oil changes.</li>
+            <li>Free tire rotation and free wiper blade pair are each redeemable once.</li>
+            <li>Prizes cannot be exchanged for cash or combined with other offers.</li>
+          </ul>
+        </div>
+      </div>
+      <div>
+        <div class="rulebox" style="margin-top:0">
+          <h3>Grand prize basics</h3>
+          <ul>
+            <li>Valid for one registered vehicle only.</li>
+            <li>Includes qualifying oil, filter, and labor.</li>
+            <li>Optional upgrades and add-on services are not included.</li>
+            <li>See the Service Manager for the full in-person winner agreement.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="faq" style="margin-top:18px">
+      <details>
+        <summary>View official promotion terms</summary>
+        <p>No purchase necessary. Redeemable at the five participating locations listed above. Must present an original winning card for verification. One prize per card. Prizes are subject to verification and official promotion terms. Cards may not be reproduced, sold, or transferred. Discounts cannot exceed the value of the qualifying oil change and cannot be combined with other offers. The 50% off prize applies to qualifying non-conventional oil changes only; conventional oil changes are excluded. Void where prohibited. Taxes, if any, are the customer’s responsibility.</p>
+        <p><strong>1 Year Free Oil Changes:</strong> Valid for one registered vehicle. Coverage begins on the first free oil change and continues for 12 months. Future oil changes are available every 6,000 miles or 6 months, whichever comes first, with earlier manufacturer-required service honored when confirmed by our team. The prize covers qualifying oil, required quantity, oil filter, and labor. Optional upgrades, additives, and other services are not included. The prize has no cash value and is not transferable.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="footer wrap">
+  <div class="foot">
+    <div>
+      <b>Magical Touch QuickLube</b>
+      <div class="smalltext">5 Magical 9 locations · 4 in Michigan, 1 in Ohio</div>
+      <div class="smalltext"><a href="#locations" style="color:#fff">Select a location</a> for addresses and directions</div>
+      <div class="smalltext">Redeem at any participating Magical Touch QuickLube location. Bring your original winning card.</div>
+    </div>
+    <div class="cta">
+      <b>Need more information?</b><br>
+      <a href="https://magicaltouchquicklube.com/" target="_blank" rel="noopener noreferrer">Visit MagicalTouchQuickLube.com</a><br>
+      <a href="https://www.instagram.com/magicaltouchquicklubes/" target="_blank" rel="noopener noreferrer" aria-label="Visit Magical Touch QuickLube on Instagram">Follow us on Instagram @magicaltouchquicklubes</a>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  const picker=document.getElementById('store-select');
+  const stores=[...document.querySelectorAll('.store-result')];
+  function updateLocation(){
+    stores.forEach((store,index)=>{ store.style.display=String(index)===picker.value ? "block" : "none"; });
+  }
+  picker.addEventListener('change',updateLocation);
+  updateLocation();
+})();
+</script>
+</body>
+</html>
